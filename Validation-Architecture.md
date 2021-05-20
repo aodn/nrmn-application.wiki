@@ -3,10 +3,14 @@
 Validation heavily use the functional Validated:
 [Validated example](https://medium.com/@johnmcclean/a-simple-functional-java-validation-example-3d2504e97d99)
 
+
+## Spec
+
+Specification:"[validation](https://universitytasmania-my.sharepoint.com/:w:/g/personal/cameron_moloney_utas_edu_au/ERsuQDzDaotMpzEoP_8GtPYB7DI2ZgbJhx5KUtcMZRsxog?e=4%3ALpkYad&at=9&CID=683500fc-bf14-178f-5993-42298d06fc39)
+
 ## Overall 
 
 
-Specification:"[validation](https://universitytasmania-my.sharepoint.com/:w:/g/personal/cameron_moloney_utas_edu_au/ERsuQDzDaotMpzEoP_8GtPYB7DI2ZgbJhx5KUtcMZRsxog?e=4%3ALpkYad&at=9&CID=683500fc-bf14-178f-5993-42298d06fc39)
 File uploaded  pulled are saved in ```nrmn.staged_job``` and each line is saved as ```nrmn.staged_row```
 
 
@@ -27,6 +31,15 @@ Global Formatted valditation
 
 
 ## Raw Validation:
-  - most of the validation are parsing values or getting database entities.
+   Most of the validation are parsing values or getting database entities. 
+   * DateFormatValidation
+   * BooleanFormatValidation
+   * DoubleFormatValidation
+   * IntegerFormatValidation
+   * MeasureJsonValidation
+   * OptionalBooleanFormatValidation // for boolean that can be Null
+   * OptionalIntegerFormatValidation // for Integer that can be Null
+   * TimeFormatValidation
+  
   
   
