@@ -34,6 +34,7 @@ the method ```toFormat`` in validation.process.RawValidation will transform the 
  job.getROws().map(row -> 
     process.validate(row , RawValidators)
  ) 
+```
 
 
 # Validators
