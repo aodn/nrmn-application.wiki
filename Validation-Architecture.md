@@ -1,19 +1,42 @@
-## requirements
+# requirements
 
 Validation heavily use the functional Validated:
 [Validated example](https://medium.com/@johnmcclean/a-simple-functional-java-validation-example-3d2504e97d99)
 
 
-## Spec
+# Spec
 
 [Validation spec](https://universitytasmania-my.sharepoint.com/:w:/g/personal/cameron_moloney_utas_edu_au/ERsuQDzDaotMpzEoP_8GtPYB7DI2ZgbJhx5KUtcMZRsxog?e=4%3ALpkYad&at=9&CID=683500fc-bf14-178f-5993-42298d06fc39)
 
-## Overall 
+# Overall 
 
 
 File uploaded  pulled are saved in ```nrmn.staged_job``` and each line is saved as ```nrmn.staged_row```
 
+# Process
+## Raw Process 
 
+Each successful raw validation return a  pair of  key value. 
+ 
+ "diver" -> Diver(...) or
+ "method" -> 1
+etc... 
+
+all combine become  ```Seq<Tuple2<String, Object>>``` which later become ```HasMap<String, Object>```.
+
+
+the method ```toFormat`` in validation.process.RawValidation will transform the seq<tuple2<String, Object>> into a stagedFormaatedRow
+
+
+
+
+```
+ job.getROws().map(row -> 
+    process.validate(row , RawValidators)
+ ) 
+
+
+# Validators
 we have 4 types of validation:
 
 Raw Validation: 
