@@ -6,12 +6,27 @@ Validation heavily use the functional Validated:
 ## Overall 
 
 
+Specification:"[validation](https://universitytasmania-my.sharepoint.com/:w:/g/personal/cameron_moloney_utas_edu_au/ERsuQDzDaotMpzEoP_8GtPYB7DI2ZgbJhx5KUtcMZRsxog?e=4%3ALpkYad&at=9&CID=683500fc-bf14-178f-5993-42298d06fc39)
 File uploaded  pulled are saved in ```nrmn.staged_job``` and each line is saved as ```nrmn.staged_row```
 
 
-we have 3 types of validation:
+we have 4 types of validation:
 
 Raw Validation: 
- run on each ```nrmn.staged_row`. this validation will check for mandatory  format check, entiy connection
+ first set of validatino run: run on each ```nrmn.staged_row`. this validation will check for mandatory  format check, entiy connection
+  if a blocking raw validation failed. the process will not continue on the formatted validation.
+
+Formatted Validation
+  A succesfull raw validation  transform a StagedRow into a StagedFormattedRow. It has similar fields has the stagedRow but Typed (no  parsing needed)
+
+Global raw validation
+ for a given job, run on all stagedRow at once. 
+
+Global Formatted valditation
+ for a given job run on all stagedFormattedRow.
 
 
+## Raw Validation:
+  - most of the validation are parsing values or getting database entities.
+  
+  
