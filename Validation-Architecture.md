@@ -32,7 +32,7 @@ Global Formatted valditation
 
 ## Raw Validation:
    Most of the validation are parsing values or getting database entities. 
-Formating:
+### Formating:
    * DateFormatValidation
    * BooleanFormatValidation
    * DoubleFormatValidation
@@ -41,12 +41,12 @@ Formating:
    * OptionalBooleanFormatValidation // for boolean that can be Null
    * OptionalIntegerFormatValidation // for Integer that can be Null
    * TimeFormatValidation
-Entity:
+### Entity:
    * DiverExists
    * ObservableItemExists
    * SiteCodeExists
    * SurveyExists
-Data: 
+### Data: 
    * ATRCMethod7BlockCheck
    * BeforeDateCheck
    * Block0DataCheck
@@ -54,3 +54,26 @@ Data:
    * DirectionDataCheck
    * SpeciesNotFoundCheck
   
+## Formatted Validation
+* DebrisZeroObs
+* MeasureBetweenL5l95
+* MeasureUnderLmax
+* Method3QuadratMax50
+* SpeciesAbundanceCheck
+* SpeciesBelongToMethodCheck
+* SpeciesInvertSizing
+* SpeciesNotSuperseeded
+* TooOldFutureDate
+* TotalCheckSum
+* Within200MSiteCheck
+## Global Raw Validation
+* ATRCMethodCheck
+* ATRCSurveyGroupComplete
+* BaseMethodCheckRaw
+* RLSMethodBlockAssociation
+* RLSMethodCheck
+
+## Global Formatted Validation
+  * Method3QuadratsMissing
+  * Method3QuadratsSum
+
