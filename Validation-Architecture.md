@@ -6,7 +6,7 @@ Validation heavily use the functional Validated:
 
 ## Spec
 
-Specification:"[validation](https://universitytasmania-my.sharepoint.com/:w:/g/personal/cameron_moloney_utas_edu_au/ERsuQDzDaotMpzEoP_8GtPYB7DI2ZgbJhx5KUtcMZRsxog?e=4%3ALpkYad&at=9&CID=683500fc-bf14-178f-5993-42298d06fc39)
+[Validation spec](https://universitytasmania-my.sharepoint.com/:w:/g/personal/cameron_moloney_utas_edu_au/ERsuQDzDaotMpzEoP_8GtPYB7DI2ZgbJhx5KUtcMZRsxog?e=4%3ALpkYad&at=9&CID=683500fc-bf14-178f-5993-42298d06fc39)
 
 ## Overall 
 
@@ -32,6 +32,7 @@ Global Formatted valditation
 
 ## Raw Validation:
    Most of the validation are parsing values or getting database entities. 
+Formating:
    * DateFormatValidation
    * BooleanFormatValidation
    * DoubleFormatValidation
@@ -40,6 +41,16 @@ Global Formatted valditation
    * OptionalBooleanFormatValidation // for boolean that can be Null
    * OptionalIntegerFormatValidation // for Integer that can be Null
    * TimeFormatValidation
-  
-  
+Entity:
+   * DiverExists
+   * ObservableItemExists
+   * SiteCodeExists
+   * SurveyExists
+Data: 
+   * ATRCMethod7BlockCheck
+   * BeforeDateCheck
+   * Block0DataCheck
+   * CoordinatesDataCheck
+   * DirectionDataCheck
+   * SpeciesNotFoundCheck
   
